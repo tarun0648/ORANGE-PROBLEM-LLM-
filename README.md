@@ -17,6 +17,9 @@
 | Q4 | AI Image generation | Mount Everest + Crow + Red sky (z=9, y=1, x=9) |
 
 ---
+## 📋 OUTPUT 
+
+<img width="1669" height="896" alt="Screenshot 2026-03-23 at 2 12 09 PM" src="https://github.com/user-attachments/assets/40fb8e0e-192b-4e04-8b14-0c69529f7c6c" />
 
 ## 🗂️ Files
 
